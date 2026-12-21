@@ -1,5 +1,14 @@
 [
   {
+    "id": "RE_kwDOOB8SOM4dUKRF",
+    "package": "release-image-generator",
+    "publishedAt": "2026-12-21T20:36:24Z",
+    "repository": "release-image-generator",
+    "summary": "Redesign the landing page: every click on \"New image\" renders a new random image, and you can step back and forth through the images you generated (also with the keyboard shortcuts R, B and F). It shows a live preview and the API URL for the chosen options and works in light and dark mode. The image API is unchanged, and the same seed still produces the same image.",
+    "url": "https://github.com/trueberryless/release-image-generator/releases/tag/release-image-generator%400.6.0",
+    "version": "0.6.0"
+  },
+  {
     "id": "RE_kwDOP4aIIc4bIPew",
     "package": "lunaria-diff-extension",
     "publishedAt": "2026-11-23T08:19:32Z",
