@@ -1,5 +1,59 @@
 [
   {
+    "id": "RE_kwDOQ2OPic4dX-Mv",
+    "package": "starlight-recipes",
+    "publishedAt": "2026-12-22T12:41:21Z",
+    "repository": "starlight-recipes",
+    "summary": "Fixes unnecessary Entry docs → <id> was not found. warnings for recipes without a translation.",
+    "url": "https://github.com/trueberryless/starlight-recipes/releases/tag/starlight-recipes%400.4.2",
+    "version": "0.4.2"
+  },
+  {
+    "id": "RE_kwDOMES_H84dXuPw",
+    "package": "starlight-view-modes",
+    "publishedAt": "2026-12-22T11:57:11Z",
+    "repository": "starlight-view-modes",
+    "summary": "Fixes the Ctrl+K shortcut blocking the page in Zen Mode with a hidden header and build warnings about missing translations.",
+    "url": "https://github.com/trueberryless/starlight-view-modes/releases/tag/starlight-view-modes%400.16.1",
+    "version": "0.16.1"
+  },
+  {
+    "id": "RE_kwDOOVA_Yc4dXuLD",
+    "package": "starlight-theme-next",
+    "publishedAt": "2026-12-22T11:56:57Z",
+    "repository": "starlight-theme-next",
+    "summary": "Updates the pagination arrows to match the chevrons used in the Next.js docs.",
+    "url": "https://github.com/trueberryless/starlight-theme-next/releases/tag/starlight-theme-next%400.6.0",
+    "version": "0.6.0"
+  },
+  {
+    "id": "RE_kwDONVHsm84dXuC-",
+    "package": "starlight-latest-version",
+    "publishedAt": "2026-12-22T11:56:33Z",
+    "repository": "starlight-latest-version",
+    "summary": "Fixes on-demand rendered version badges failing with a Cannot find native binding error when using Starlight 0.43.",
+    "url": "https://github.com/trueberryless/starlight-latest-version/releases/tag/starlight-latest-version%400.9.2",
+    "version": "0.9.2"
+  },
+  {
+    "id": "RE_kwDOWcZp4s4dXt7s",
+    "package": "awesome-awesome",
+    "publishedAt": "2026-12-22T11:56:13Z",
+    "repository": "awesome-awesome",
+    "summary": "Adds the awesome command with update, import, render, check, why and compare, which generates an awesome list from npm, GitHub, crates.io, git repositories and custom sources.",
+    "url": "https://github.com/trueberryless/awesome-awesome/releases/tag/awesome-awesome%400.1.0",
+    "version": "0.1.0"
+  },
+  {
+    "id": "RE_kwDOOVA_Yc4dXipY",
+    "package": "starlight-theme-next",
+    "publishedAt": "2026-12-22T11:31:49Z",
+    "repository": "starlight-theme-next",
+    "summary": "Fixes the position and colors of the header search button with the new Pagefind UI coming in Starlight 0.44.0.",
+    "url": "https://github.com/trueberryless/starlight-theme-next/releases/tag/starlight-theme-next%400.5.2",
+    "version": "0.5.2"
+  },
+  {
     "id": "RE_kwDOOB8SOM4dUKRF",
     "package": "release-image-generator",
     "publishedAt": "2026-12-21T20:36:24Z",
