@@ -1,5 +1,41 @@
 [
   {
+    "id": "RE_kwDONRUzM84dhq84",
+    "package": "template-files",
+    "publishedAt": "2026-12-23T23:19:32Z",
+    "repository": "template-files",
+    "summary": "Fixes the Tangled mirror pushing private repositories and failing for repositories that don't exist on Tangled.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.19.1",
+    "version": "0.19.1"
+  },
+  {
+    "id": "RE_kwDONRUzM84dhe3A",
+    "package": "template-files",
+    "publishedAt": "2026-12-23T22:26:59Z",
+    "repository": "template-files",
+    "summary": "Adds the CI workflow to every repository, trimmed to what the repository can run: steps whose package.json script is missing are left out, the end-to-end job only runs with a Playwright config, and the test job runs pnpm test when there is no test:coverage script. A repository without any of the scripts gets no workflow. The ci option now only adds the oxlint config and the test tooling.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.19.0",
+    "version": "0.19.0"
+  },
+  {
+    "id": "RE_kwDONJ5zGc4dhEgt",
+    "package": "starlight-plugins-docs-components",
+    "publishedAt": "2026-12-23T20:44:50Z",
+    "repository": "starlight-plugins-docs-components",
+    "summary": "Fixes builds failing when the resource lists can't be fetched. The plugin now retries once, then logs a warning and uses a bundled copy of the lists.",
+    "url": "https://github.com/trueberryless/starlight-plugins-docs-components/releases/tag/starlight-plugins-docs-components%400.7.3",
+    "version": "0.7.3"
+  },
+  {
+    "id": "RE_kwDOUysSX84dgbap",
+    "package": "starlight-compass",
+    "publishedAt": "2026-12-23T18:27:05Z",
+    "repository": "starlight-compass",
+    "summary": "Adds the openaiDecisions() provider, which answers questions with the OpenAI Decisions API and GPT-6 Luna, or any other server implementing the API, like LocalAI. It works with the ask option too.",
+    "url": "https://github.com/trueberryless/starlight-compass/releases/tag/starlight-compass%400.3.0",
+    "version": "0.3.0"
+  },
+  {
     "id": "RE_kwDOQ2OPic4dX-Mv",
     "package": "starlight-recipes",
     "publishedAt": "2026-12-22T12:41:21Z",
