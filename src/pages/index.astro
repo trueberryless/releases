@@ -1,11 +1,10 @@
 ---
+import TheItem from "../components/TheItem.astro";
+import Layout from "../layouts/Layout.astro";
 import { PROFILE, SITE_TITLE } from "../libs/config";
 import { getLastReleaseDate, getRecentReleases } from "../libs/data";
 import { RSS_PATH } from "../libs/rss";
 import { formatTimeAgo } from "../libs/time";
-
-import TheItem from "../components/TheItem.astro";
-import Layout from "../layouts/Layout.astro";
 
 const profileUrl = PROFILE.website;
 const githubUrl = `https://github.com/${PROFILE.login}`;
