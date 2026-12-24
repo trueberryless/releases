@@ -1,5 +1,14 @@
 [
   {
+    "id": "RE_kwDONRUzM84dhuQt",
+    "package": "template-files",
+    "publishedAt": "2026-12-23T23:34:14Z",
+    "repository": "template-files",
+    "summary": "Fixes the label, settings and prune reports naming private repositories.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.19.2",
+    "version": "0.19.2"
+  },
+  {
     "id": "RE_kwDONRUzM84dhq84",
     "package": "template-files",
     "publishedAt": "2026-12-23T23:19:32Z",
