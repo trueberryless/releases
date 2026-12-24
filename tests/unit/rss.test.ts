@@ -12,7 +12,11 @@ const now = new Date("2024-03-15T12:00:00Z");
 
 describe("getRSSOptions", () => {
   test("includes release items", () => {
-    const { items } = getRSSOptions([createRelease("1", "2024-03-01")], site, now);
+    const { items } = getRSSOptions(
+      [createRelease("1", "2024-03-01")],
+      site,
+      now
+    );
 
     expect(items).toEqual([
       {
@@ -131,9 +135,9 @@ describe("getRSSArchiveOptions", () => {
   });
 
   test("throws for unknown archives", () => {
-    expect(() =>
-      getRSSArchiveOptions(releases, site, "2020-01", now)
-    ).toThrow("Unknown RSS archive `2020-01`.");
+    expect(() => getRSSArchiveOptions(releases, site, "2020-01", now)).toThrow(
+      "Unknown RSS archive `2020-01`."
+    );
   });
 });
 
