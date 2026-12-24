@@ -48,7 +48,9 @@ describe("parseReleaseTag", () => {
 
   test("ignores tags without a semantic version", () => {
     expect(parseReleaseTag("v1")).toBeUndefined();
-    expect(parseReleaseTag("main-f8984e0b6438136993d57aaf3e81a6fca7cbd99f")).toBeUndefined();
+    expect(
+      parseReleaseTag("main-f8984e0b6438136993d57aaf3e81a6fca7cbd99f")
+    ).toBeUndefined();
   });
 });
 
@@ -102,21 +104,35 @@ describe("getReleases", () => {
   test("returns the published releases of all repositories from newest to oldest", () => {
     const repositories: GitHubRepository[] = [
       getTestRepository("foo", [
-        getTestRelease({ id: "1", publishedAt: "2026-01-01T00:00:00Z", tagName: "foo@1.0.0" }),
-        getTestRelease({ id: "2", publishedAt: "2026-03-01T00:00:00Z", tagName: "v1.1.0" }),
+        getTestRelease({
+          id: "1",
+          publishedAt: "2026-01-01T00:00:00Z",
+          tagName: "foo@1.0.0",
+        }),
+        getTestRelease({
+          id: "2",
+          publishedAt: "2026-03-01T00:00:00Z",
+          tagName: "v1.1.0",
+        }),
       ]),
       getTestRepository("bar", [
-        getTestRelease({ id: "3", publishedAt: "2026-02-01T00:00:00Z", tagName: "baz@0.1.0" }),
+        getTestRelease({
+          id: "3",
+          publishedAt: "2026-02-01T00:00:00Z",
+          tagName: "baz@0.1.0",
+        }),
       ]),
     ];
 
     expect(
-      getReleases(repositories, 10).map(({ id, package: name, repository, version }) => ({
-        id,
-        name,
-        repository,
-        version,
-      }))
+      getReleases(repositories, 10).map(
+        ({ id, package: name, repository, version }) => ({
+          id,
+          name,
+          repository,
+          version,
+        })
+      )
     ).toEqual([
       { id: "2", name: "foo", repository: "foo", version: "1.1.0" },
       { id: "3", name: "baz", repository: "bar", version: "0.1.0" },
@@ -155,15 +171,24 @@ describe("isSeparatedFromPreviousRelease", () => {
 
     expect(isSeparatedFromPreviousRelease(release, undefined)).toBe(false);
     expect(
-      isSeparatedFromPreviousRelease(release, getTestReleaseInfo("2026-01-01T11:00:00Z"))
+      isSeparatedFromPreviousRelease(
+        release,
+        getTestReleaseInfo("2026-01-01T11:00:00Z")
+      )
     ).toBe(false);
     expect(
-      isSeparatedFromPreviousRelease(release, getTestReleaseInfo("2026-01-01T11:00:01Z"))
+      isSeparatedFromPreviousRelease(
+        release,
+        getTestReleaseInfo("2026-01-01T11:00:01Z")
+      )
     ).toBe(true);
   });
 });
 
-function getTestRepository(name: string, releases: GitHubRelease[]): GitHubRepository {
+function getTestRepository(
+  name: string,
+  releases: GitHubRelease[]
+): GitHubRepository {
   return { name, releases: { nodes: releases } };
 }
 
