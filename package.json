@@ -31,9 +31,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.0.3",
-    "@types/node": "^24.19.0",
+    "@types/node": "^26.6.12",
     "oxfmt": "^0.84.0",
     "typescript": "^6.0.3",
     "vitest": "^5.0.2"
