@@ -1,5 +1,50 @@
 [
   {
+    "id": "RE_kwDONRUzM84dvaEk",
+    "package": "template-files",
+    "publishedAt": "2026-12-26T23:22:16Z",
+    "repository": "template-files",
+    "summary": "Merges every sync pull request as soon as its checks pass instead of 20 minutes after a sync.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.25.0",
+    "version": "0.25.0"
+  },
+  {
+    "id": "RE_kwDONRUzM84dvUaW",
+    "package": "template-files",
+    "publishedAt": "2026-12-26T22:51:22Z",
+    "repository": "template-files",
+    "summary": "Adds time limits to every job in the synced workflows, so a job that hangs fails after 30 minutes in CI and after 15 minutes everywhere else instead of after 6 hours.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.24.0",
+    "version": "0.24.0"
+  },
+  {
+    "id": "RE_kwDONRUzM84dvHLM",
+    "package": "template-files",
+    "publishedAt": "2026-12-26T21:42:43Z",
+    "repository": "template-files",
+    "summary": "Runs only the tests a pull request affects in the CI workflow of every repository whose test script is Vitest. Pushes to the default branch and a weekly run keep the full suite with coverage. A pull request also gets the full suite when it changes anything but source files, or when no test is selected.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.23.0",
+    "version": "0.23.0"
+  },
+  {
+    "id": "RE_kwDOPWdJr84dvDUr",
+    "package": "terraform-variables-language-server",
+    "publishedAt": "2026-12-26T21:23:18Z",
+    "repository": "terraform-variables-resolution",
+    "summary": "Fixes the path of the terraform-variables-language-server command, which npm had to correct when publishing.",
+    "url": "https://github.com/trueberryless/terraform-variables-resolution/releases/tag/terraform-variables-language-server%400.1.1",
+    "version": "0.1.1"
+  },
+  {
+    "id": "RE_kwDOPWdJr84dvDT8",
+    "package": "terraform-variables-resolution",
+    "publishedAt": "2026-12-26T21:23:15Z",
+    "repository": "terraform-variables-resolution",
+    "summary": "Shows in the status bar how many files are indexed while the workspace loads.",
+    "url": "https://github.com/trueberryless/terraform-variables-resolution/releases/tag/terraform-variables-resolution%400.2.1",
+    "version": "0.2.1"
+  },
+  {
     "id": "RE_kwDOPWdJr84duhi5",
     "package": "terraform-variables-language-server",
     "publishedAt": "2026-12-26T18:38:16Z",
