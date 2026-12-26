@@ -1,5 +1,86 @@
 [
   {
+    "id": "RE_kwDOPWdJr84duhi5",
+    "package": "terraform-variables-language-server",
+    "publishedAt": "2026-12-26T18:38:16Z",
+    "repository": "terraform-variables-resolution",
+    "summary": "Adds a language server that shows the values of Terraform variables, locals and module outputs as inlay hints. It is used by the Zed extension and works with every editor that supports the Language Server Protocol.",
+    "url": "https://github.com/trueberryless/terraform-variables-resolution/releases/tag/terraform-variables-language-server%400.1.0",
+    "version": "0.1.0"
+  },
+  {
+    "id": "RE_kwDOPWdJr84duhiG",
+    "package": "terraform-variables-resolution",
+    "publishedAt": "2026-12-26T18:38:13Z",
+    "repository": "terraform-variables-resolution",
+    "summary": "Adds support for OpenTofu's .tofu files, and gives .tfvars files the terraform-vars language, like the official Terraform extension does.",
+    "url": "https://github.com/trueberryless/terraform-variables-resolution/releases/tag/terraform-variables-resolution%400.2.0",
+    "version": "0.2.0"
+  },
+  {
+    "id": "RE_kwDONRUzM84duJSF",
+    "package": "template-files",
+    "publishedAt": "2026-12-26T16:48:01Z",
+    "repository": "template-files",
+    "summary": "Removes the ci option from awesome-starlight and awesome-atproto, so their CI only runs the scripts they already have.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.22.1",
+    "version": "0.22.1"
+  },
+  {
+    "id": "RE_kwDOQ2OPic4duHi5",
+    "package": "starlight-recipes",
+    "publishedAt": "2026-12-26T16:40:30Z",
+    "repository": "starlight-recipes",
+    "summary": "Refactors the timer toggle of recipe instructions.",
+    "url": "https://github.com/trueberryless/starlight-recipes/releases/tag/starlight-recipes%400.4.3",
+    "version": "0.4.3"
+  },
+  {
+    "id": "RE_kwDONRUzM84duGNu",
+    "package": "template-files",
+    "publishedAt": "2026-12-26T16:34:54Z",
+    "repository": "template-files",
+    "summary": "Syncs the repositories only when a release is merged instead of on every push, and adds a weekly changeset for dependency updates that came without one.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.22.0",
+    "version": "0.22.0"
+  },
+  {
+    "id": "RE_kwDOWcZp4s4duGMf",
+    "package": "awesome-awesome",
+    "publishedAt": "2026-12-26T16:34:48Z",
+    "repository": "awesome-awesome",
+    "summary": "Refactors how tracking parameters are removed from URLs.",
+    "url": "https://github.com/trueberryless/awesome-awesome/releases/tag/awesome-awesome%400.1.1",
+    "version": "0.1.1"
+  },
+  {
+    "id": "RE_kwDOUysSX84duDOK",
+    "package": "starlight-compass",
+    "publishedAt": "2026-12-26T16:21:43Z",
+    "repository": "starlight-compass",
+    "summary": "Refactors how the documentation audit collects its results.",
+    "url": "https://github.com/trueberryless/starlight-compass/releases/tag/starlight-compass%400.3.1",
+    "version": "0.3.1"
+  },
+  {
+    "id": "RE_kwDOP4aIIc4duC9n",
+    "package": "lunaria-diff-extension",
+    "publishedAt": "2026-12-26T16:20:39Z",
+    "repository": "lunaria-diff-extension",
+    "summary": "remove unused separator (#13) (e9a1ed7)",
+    "url": "https://github.com/trueberryless/lunaria-diff-extension/releases/tag/v0.2.1",
+    "version": "0.2.1"
+  },
+  {
+    "id": "RE_kwDONRUzM84duAUT",
+    "package": "template-files",
+    "publishedAt": "2026-12-26T16:10:18Z",
+    "repository": "template-files",
+    "summary": "Adds awesome-starlight and awesome-atproto to the synced repositories.",
+    "url": "https://github.com/trueberryless/template-files/releases/tag/template-files%400.21.0",
+    "version": "0.21.0"
+  },
+  {
     "id": "RE_kwDONRUzM84dt_Ec",
     "package": "template-files",
     "publishedAt": "2026-12-26T16:05:17Z",
